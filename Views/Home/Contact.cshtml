@@ -1,0 +1,249 @@
+﻿@model ContactModel
+@{
+    ViewData["Title"] = "Contact Us - Get a Quote | Surekh Graphics Belagavi";
+}
+
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Contact Information</h1>
+        <p>Professional design and printing services | Belagavi, Karnataka</p>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section">
+    <div class="container">
+        <div class="contact-wrapper">
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <h2>Request Information</h2>
+                <p>Submit your project requirements and we'll respond promptly</p>
+
+                @if (TempData["Success"] != null)
+                {
+                    <div class="alert alert-success">
+                        <i class="fas fa-check-circle"></i>
+                        @TempData["Success"]
+                    </div>
+                }
+
+                @if (TempData["Error"] != null)
+                {
+                    <div class="alert alert-error">
+                        <i class="fas fa-exclamation-circle"></i>
+                        @TempData["Error"]
+                    </div>
+                }
+
+                <form asp-action="Contact" method="post" class="contact-form">
+                    @Html.AntiForgeryToken()
+
+                    <div class="form-group">
+                        <label asp-for="Name">Your Name <span class="required">*</span></label>
+                        <input asp-for="Name" class="form-control" placeholder="Enter your full name" />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label asp-for="Email">Email Address <span class="required">*</span></label>
+                            <input asp-for="Email" class="form-control" placeholder="your@email.com" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label asp-for="Phone">Phone Number <span class="required">*</span></label>
+                            <input asp-for="Phone" class="form-control" placeholder="+91 XXXXX XXXXX" />
+                            <span asp-validation-for="Phone" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Subject">Subject <span class="required">*</span></label>
+                        <input asp-for="Subject" class="form-control" placeholder="What is your inquiry about?" />
+                        <span asp-validation-for="Subject" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Message">Message <span class="required">*</span></label>
+                        <textarea asp-for="Message" class="form-control" rows="5" placeholder="Tell us more about your requirements..."></textarea>
+                        <span asp-validation-for="Message" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-gradient btn-block">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info-container">
+                <h2>Business Information</h2>
+                <p>Reach us through the following channels for inquiries and project discussions</p>
+
+                <div class="contact-info-list">
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Visit Us</h4>
+                            <p>Surekh Graphics<br>Belagavi, Karnataka, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Call Us</h4>
+                            <p><a href="tel:9380365686">9380365686</a><br><a href="tel:8073645611">8073645611</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Us</h4>
+                            <p><a href="mailto:surekhgraphics18@gmail.com">surekhgraphics18@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Visit Our Website</h4>
+                            <p><a href="https://www.surekhgraphics.com" target="_blank">www.surekhgraphics.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Follow Us</h4>
+                            <p><a href="https://instagram.com/surekh.graphics" target="_blank">@@surekh.graphics</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Business Hours</h4>
+                            <p>Monday - Saturday: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-connect">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links-large">
+                        <a href="https://instagram.com/surekh.graphics" target="_blank" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" class="social-link" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="social-link" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                            <span>Twitter</span>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section class="map-section">
+    <div class="container">
+        <h2>Find Us on Map</h2>
+        <div class="map-container">
+            <!-- Google Maps Embed - Update with actual location coordinates -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248849.5659897327!2d77.46612763749998!3d12.954280799999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sBelagavi%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                    width="100%"
+                    height="450"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        <p class="map-note">
+            <i class="fas fa-info-circle"></i>
+            Click on the map for directions or to view in Google Maps
+        </p>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Service Information</h2>
+            <p>Common questions about our services and processes</p>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> What are typical project timelines?</h4>
+                <p>Standard projects typically require 3-5 business days. Timeline varies based on project complexity and current workload. Rush service available for urgent requirements.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> Do you provide design revisions?</h4>
+                <p>Yes, reasonable revisions are included in our design services to ensure client satisfaction with final output.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> What file formats are provided?</h4>
+                <p>Print-ready PDF files are standard. Source files (AI, PSD) available upon request with appropriate licensing.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> What services are offered?</h4>
+                <p>Complete design and printing services including corporate branding, wedding invitations, marketing materials, and large format printing.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> What payment methods are accepted?</h4>
+                <p>Cash, bank transfer, UPI, and major credit/debit cards. Invoice provided for all transactions.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> Is delivery available?</h4>
+                <p>Yes, delivery services available across Karnataka. Shipping charges calculated based on location and order specifications.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Contact CTA -->
+<section class="cta-section-modern">
+    <div class="container">
+        <div class="cta-content-modern">
+            <h2>Schedule a Consultation</h2>
+            <p>Contact us to discuss your project specifications and receive a detailed quotation.</p>
+            <div class="cta-buttons">
+                <a href="tel:9380365686" class="btn btn-white"><i class="fas fa-phone-alt"></i> 9380365686</a>
+                <a href="tel:8073645611" class="btn btn-outline-white"><i class="fas fa-phone-alt"></i> 8073645611</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

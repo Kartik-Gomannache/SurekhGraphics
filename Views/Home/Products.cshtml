@@ -1,0 +1,465 @@
+﻿@{
+    ViewData["Title"] = "Services - Surekh Graphics | Professional Design & Printing";
+}
+
+<!-- Services Header -->
+<section class="services-header-section">
+    <div class="container">
+        <h1>Expert graphic design and premium printing solutions for all your business needs</h1>
+    </div>
+</section>
+
+<!-- Main Services Section with Sidebar -->
+<section class="services-main-wrapper">
+    <div class="container-fluid-services">
+        <div class="services-grid-layout">
+
+            <!-- Left Sidebar - Filter -->
+            <aside class="services-sidebar">
+                <div class="filter-toggle-mobile">
+                    <button class="mobile-filter-btn" id="mobileFilterToggle">
+                        <i class="fas fa-filter"></i> Filter
+                    </button>
+                </div>
+
+                <div class="sidebar-content" id="sidebarContent">
+                    <!-- Search Box -->
+                    <div class="search-box">
+                        <input type="text" id="searchServices" placeholder="Search services..." class="search-input">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+
+                    <!-- Quick Buttons -->
+                    <div class="quick-filters">
+                        <button class="quick-filter-btn active" id="allServicesBtn">
+                            <i class="fas fa-th"></i> All Services
+                        </button>
+                        <button class="quick-filter-btn" id="featuredBtn">
+                            <i class="fas fa-star"></i> Featured
+                        </button>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="categories-section">
+                        <h3>Categories</h3>
+                        <div class="category-list">
+                            <label class="category-item">
+                                <input type="checkbox" data-category="design" checked>
+                                <span class="category-icon"><i class="fas fa-pen-nib"></i></span>
+                                <span class="category-name">Design</span>
+                                <span class="category-count">(6)</span>
+                            </label>
+                            <label class="category-item">
+                                <input type="checkbox" data-category="printing" checked>
+                                <span class="category-icon"><i class="fas fa-print"></i></span>
+                                <span class="category-name">Printing</span>
+                                <span class="category-count">(6)</span>
+                            </label>
+                            <label class="category-item">
+                                <input type="checkbox" data-category="wedding" checked>
+                                <span class="category-icon"><i class="fas fa-ring"></i></span>
+                                <span class="category-name">Wedding</span>
+                                <span class="category-count">(5)</span>
+                            </label>
+                            <label class="category-item">
+                                <input type="checkbox" data-category="marketing" checked>
+                                <span class="category-icon"><i class="fas fa-bullhorn"></i></span>
+                                <span class="category-name">Marketing</span>
+                                <span class="category-count">(6)</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <div class="services-content-area">
+
+                <!-- Services Count -->
+                <div class="services-count-bar">
+                    <p>Showing <strong><span id="serviceCount">23</span> of 30</strong></p>
+                </div>
+
+                <!-- Our Quality Partners Section -->
+                <section class="quality-partners-section">
+                    <div class="partners-header">
+                        <h2><i class="fas fa-award"></i> Our Quality Partners</h2>
+                        <p>Trusted by designers and brands worldwide</p>
+                    </div>
+                    <div class="partners-grid">
+                        <div class="partner-card">
+                            <div class="partner-logo-box">
+                                <img src="https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=300&h=200&fit=crop" alt="Premium Materials" loading="lazy" />
+                            </div>
+                            <h3>Premium Materials</h3>
+                            <p>Quality papers & finishes</p>
+                        </div>
+                        <div class="partner-card">
+                            <div class="partner-logo-box">
+                                <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=300&h=200&fit=crop" alt="Professional Inks" loading="lazy" />
+                            </div>
+                            <h3>Professional Inks</h3>
+                            <p>Vibrant color printing</p>
+                        </div>
+                        <div class="partner-card">
+                            <div class="partner-logo-box">
+                                <img src="https://images.unsplash.com/photo-1586996292898-71f4036c4e07?w=300&h=200&fit=crop" alt="Modern Equipment" loading="lazy" />
+                            </div>
+                            <h3>Modern Equipment</h3>
+                            <p>Latest printing technology</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Services Grid -->
+                <div class="services-grid-cards">
+
+                    <!-- Design Services -->
+                    <div class="service-card" data-category="design">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1542744173-05336fcc7ad4?w=400&h=400&fit=crop" alt="Brand Identity Design" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Brand Identity Design</h3>
+                            <p>Complete brand identity packages with logo design</p>
+                            <span class="service-tag">Design</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="design">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=400&fit=crop" alt="Logo Design" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Logo Design</h3>
+                            <p>Professional logo design services</p>
+                            <span class="service-tag">Design</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="design">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=400&h=400&fit=crop" alt="Graphic Design" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Graphic Design</h3>
+                            <p>Creative graphic design solutions</p>
+                            <span class="service-tag">Design</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="design">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=400&fit=crop" alt="Business Cards Design" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Business Cards Design</h3>
+                            <p>Professional business card designs</p>
+                            <span class="service-tag">Design</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="design">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&h=400&fit=crop" alt="Packaging Design" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Packaging Design</h3>
+                            <p>Custom product packaging design</p>
+                            <span class="service-tag">Design</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="design">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=400&fit=crop" alt="Stationery Design" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Stationery Design</h3>
+                            <p>Complete business stationery sets</p>
+                            <span class="service-tag">Design</span>
+                        </div>
+                    </div>
+
+                    <!-- Printing Services -->
+                    <div class="service-card" data-category="printing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=400&fit=crop" alt="Business Card Printing" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Business Card Printing</h3>
+                            <p>Premium business cards with quality finishes</p>
+                            <span class="service-tag">Printing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="printing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1563906267088-b029e7101114?w=400&h=400&fit=crop" alt="Banner Printing" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Vinyl Banners</h3>
+                            <p>Large format banner printing</p>
+                            <span class="service-tag">Printing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="printing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&h=400&fit=crop" alt="Poster Printing" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Poster Printing</h3>
+                            <p>High-quality poster printing services</p>
+                            <span class="service-tag">Printing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="printing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400&h=400&fit=crop" alt="Letterhead Printing" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Letterhead Printing</h3>
+                            <p>Professional letterhead printing</p>
+                            <span class="service-tag">Printing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="printing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=400&h=400&fit=crop" alt="ID Card Printing" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>ID Card Printing</h3>
+                            <p>Employee ID cards with quality printing</p>
+                            <span class="service-tag">Printing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="printing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?w=400&h=400&fit=crop" alt="Sticker Printing" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Stickers & Labels</h3>
+                            <p>Custom sticker printing services</p>
+                            <span class="service-tag">Printing</span>
+                        </div>
+                    </div>
+
+                    <!-- Wedding Services -->
+                    <div class="service-card" data-category="wedding">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=400&h=400&fit=crop" alt="Wedding Cards" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Wedding Invitations</h3>
+                            <p>Elegant wedding invitation designs</p>
+                            <span class="service-tag">Wedding</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="wedding">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1464207687429-7505649dae38?w=400&h=400&fit=crop" alt="Save the Date" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Save the Date Cards</h3>
+                            <p>Pre-wedding announcement cards</p>
+                            <span class="service-tag">Wedding</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="wedding">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=400&h=400&fit=crop" alt="Birthday Cards" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Birthday Invitations</h3>
+                            <p>Custom birthday invitation cards</p>
+                            <span class="service-tag">Wedding</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="wedding">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=400&fit=crop" alt="Event Cards" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Event Invitations</h3>
+                            <p>Professional event invitation cards</p>
+                            <span class="service-tag">Wedding</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="wedding">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=400&h=400&fit=crop" alt="Anniversary Cards" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Anniversary Cards</h3>
+                            <p>Milestone celebration cards</p>
+                            <span class="service-tag">Wedding</span>
+                        </div>
+                    </div>
+
+                    <!-- Marketing Services -->
+                    <div class="service-card" data-category="marketing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1586339949916-3e9457bef6d3?w=400&h=400&fit=crop" alt="Brochures" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Brochure Printing</h3>
+                            <p>Multi-page brochures for marketing</p>
+                            <span class="service-tag">Marketing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="marketing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1541599540903-216a46219f3f?w=400&h=400&fit=crop" alt="Flyers" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Flyers & Pamphlets</h3>
+                            <p>Promotional flyers and pamphlets</p>
+                            <span class="service-tag">Marketing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="marketing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1579762715118-a6f1d4b934f1?w=400&h=400&fit=crop" alt="Catalogs" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Product Catalogs</h3>
+                            <p>Professional catalog printing</p>
+                            <span class="service-tag">Marketing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="marketing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?w=400&h=400&fit=crop" alt="Roll-up Stands" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Roll-up Stands</h3>
+                            <p>Portable display solutions</p>
+                            <span class="service-tag">Marketing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="marketing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1591696331096-1f853d16aadf?w=400&h=400&fit=crop" alt="Certificates" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Certificates</h3>
+                            <p>Professional certificates printing</p>
+                            <span class="service-tag">Marketing</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-category="marketing">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1491841573634-28140fc7ced7?w=400&h=400&fit=crop" alt="Book Printing" loading="lazy" />
+                        </div>
+                        <div class="service-info">
+                            <h3>Book Printing</h3>
+                            <p>Complete book printing services</p>
+                            <span class="service-tag">Marketing</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section-modern">
+    <div class="container">
+        <div class="cta-content-modern">
+            <h2>Need Custom Design or Printing Services?</h2>
+            <p>Contact us today to discuss your requirements and get a professional quotation.</p>
+            <div class="cta-buttons">
+                <a asp-controller="Home" asp-action="Contact" class="btn btn-white">Contact Us</a>
+                <a href="tel:9380365686" class="btn btn-outline-white"><i class="fas fa-phone-alt"></i> 9380365686</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryCheckboxes = document.querySelectorAll('.category-item input[type="checkbox"]');
+            const serviceCards = document.querySelectorAll('.service-card');
+            const serviceCount = document.getElementById('serviceCount');
+            const searchInput = document.getElementById('searchServices');
+            const allServicesBtn = document.getElementById('allServicesBtn');
+            const featuredBtn = document.getElementById('featuredBtn');
+            const mobileFilterToggle = document.getElementById('mobileFilterToggle');
+            const sidebarContent = document.getElementById('sidebarContent');
+
+            // Mobile filter toggle
+            if (mobileFilterToggle) {
+                mobileFilterToggle.addEventListener('click', function() {
+                    sidebarContent.classList.toggle('show');
+                });
+            }
+
+            function filterServices() {
+                const selectedCategories = Array.from(categoryCheckboxes)
+                    .filter(cb => cb.checked)
+                    .map(cb => cb.dataset.category);
+
+                const searchTerm = searchInput.value.toLowerCase();
+                let visibleCount = 0;
+
+                serviceCards.forEach(card => {
+                    const category = card.dataset.category;
+                    const title = card.querySelector('h3').textContent.toLowerCase();
+                    const description = card.querySelector('p').textContent.toLowerCase();
+
+                    const matchesCategory = selectedCategories.includes(category);
+                    const matchesSearch = title.includes(searchTerm) || description.includes(searchTerm);
+
+                    if (matchesCategory && matchesSearch) {
+                        card.style.display = 'block';
+                        visibleCount++;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+
+                serviceCount.textContent = visibleCount;
+            }
+
+            // Filter event listeners
+            categoryCheckboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', filterServices);
+            });
+
+            searchInput.addEventListener('input', filterServices);
+
+            allServicesBtn.addEventListener('click', function() {
+                categoryCheckboxes.forEach(cb => cb.checked = true);
+                searchInput.value = '';
+                filterServices();
+                allServicesBtn.classList.add('active');
+                featuredBtn.classList.remove('active');
+            });
+
+            featuredBtn.addEventListener('click', function() {
+                // Can implement featured logic here
+                featuredBtn.classList.add('active');
+                allServicesBtn.classList.remove('active');
+            });
+
+            // Initial filter
+            filterServices();
+        });
+    </script>
+}
